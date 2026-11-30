@@ -1,0 +1,6 @@
+{
+  "name": "OmniVoice Studio",
+  "description": "AI Voice Synthesis, Zero-Shot Cloning, and Multi-Character Dubbing Studio powered by OmniVoice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
